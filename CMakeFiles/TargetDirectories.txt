@@ -1,0 +1,6 @@
+/Users/f.volosnev/edu/OOP/oop_homework_1/CMakeFiles/gtest_lib.dir
+/Users/f.volosnev/edu/OOP/oop_homework_1/CMakeFiles/gtest_exe.dir
+/Users/f.volosnev/edu/OOP/oop_homework_1/CMakeFiles/tests.dir
+/Users/f.volosnev/edu/OOP/oop_homework_1/CMakeFiles/test.dir
+/Users/f.volosnev/edu/OOP/oop_homework_1/CMakeFiles/edit_cache.dir
+/Users/f.volosnev/edu/OOP/oop_homework_1/CMakeFiles/rebuild_cache.dir
